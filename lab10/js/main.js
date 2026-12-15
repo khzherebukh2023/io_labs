@@ -1,4 +1,3 @@
-// Завдання 1: Ромб із цифр
 let n = Number(prompt("Завдання 1. Введіть розмір ромба n:"));
 
 for (let i = 1; i <= n; i++) {
@@ -29,7 +28,6 @@ for (let i = n - 1; i >= 1; i--) {
     console.log(row);
 }
 
-// Завдання 2: Числовий ряд S = 1 + 1/2 + ... + 1/n
 let count = Number(prompt("Завдання 2. Введіть n для ряду:"));
 let sum = 0;
 let series = "";
@@ -45,7 +43,6 @@ for (let i = 1; i <= count; i++) {
 console.log("Ряд: " + series);
 console.log("Сума S = " + sum);
 
-// Завдання 3: Вгадай число від 1 до 20
 let secret = Math.floor(Math.random() * 20) + 1;
 let guess;
 
